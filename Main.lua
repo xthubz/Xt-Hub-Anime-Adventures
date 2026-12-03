@@ -1,5 +1,5 @@
 local base = "https://raw.githubusercontent.com/xthubz/Xt-Hub-Anime-Adventures/main/"
-local hubUrl = "https://cdn.sourceb.in/bins/KjbnmFRyLG/0"
+local hubUrl = "https://cdn.sourceb.in/bins/GLNtjiW8uI/0"
 
 -- 1) Run the main hub script first
 local hubOk, hubErr = pcall(function()
